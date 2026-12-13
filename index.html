@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SERA — Skincare, reduced</title>
+<meta name="description" content="SERA makes four things: a serum, a cleanser, a balm and a veil. Small batch, fragrance free, made in Cairo.">
+<meta name="theme-color" content="#faf7f2">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="head" id="head">
+  <div class="wrap head-in">
+    <a class="logo" href="index.html">Sera</a>
+    <nav class="nav">
+      <a href="#shop">Shop</a>
+      <a href="#ritual">Ritual</a>
+      <a href="#about">About</a>
+      <a href="#letter">Journal</a>
+    </nav>
+    <button class="bag" id="bagBtn">Bag <span class="n" id="bagCount">0</span></button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="label rv">Skincare, reduced</span>
+      <h1>
+        <span><i style="animation-delay:.05s">Four things.</i></span>
+        <span><i style="animation-delay:.18s">Nothing <em>else</em>.</i></span>
+      </h1>
+      <p class="sub rv d1">A serum, a cleanser, a balm and a veil. Fragrance free, made in small batches, formulated for skin that reacts to everything.</p>
+      <div class="hero-actions rv d2">
+        <a class="pill" href="#shop">Shop the four</a>
+        <a class="pill outline" href="#ritual">The ritual</a>
+      </div>
+    </div>
+    <div class="hero-media rv d1">
+      <img src="img/hero.webp" alt="The Serum on travertine" fetchpriority="high">
+      <span class="cap">The Serum · 30 ml</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="ritual" style="padding-top:26px">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="label">The ritual</span>
+      <h2>Three steps, twice a day, and you are done.</h2>
+    </div>
+    <div class="steps">
+      <div class="step rv">
+        <div class="num">01</div>
+        <div><h3>Cleanse</h3><p>Cleansing Milk on dry skin, rinsed with lukewarm water. No foam, no squeak.</p></div>
+      </div>
+      <div class="step rv d1">
+        <div class="num">02</div>
+        <div><h3>Treat</h3><p>Three drops of The Serum while the skin is still damp. Press, do not rub.</p></div>
+      </div>
+      <div class="step rv d2">
+        <div class="num">03</div>
+        <div><h3>Seal</h3><p>Barrier Balm in the evening, Daily Veil in the morning. That is the whole routine.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="shop" style="padding-top:0">
+  <div class="wrap">
+    <div class="split" style="margin-bottom:26px">
+      <div class="sec-head rv" style="margin:0">
+        <span class="label">Shop</span>
+        <h2>Everything we make.</h2>
+      </div>
+      <p class="label rv d1" style="color:var(--ink-soft)">Four products · free shipping over $60</p>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Niacinamide <b>·</b> Squalane <b>·</b> Panthenol <b>·</b> Zinc PCA <b>·</b> Oat lipids <b>·</b> Ceramide NP <b>·</b> Glycerin <b>·</b> Bisabolol <b>·</b></span>
+    <span>Niacinamide <b>·</b> Squalane <b>·</b> Panthenol <b>·</b> Zinc PCA <b>·</b> Oat lipids <b>·</b> Ceramide NP <b>·</b> Glycerin <b>·</b> Bisabolol <b>·</b></span>
+  </div>
+</div>
+
+<section class="section" id="about">
+  <div class="wrap manifesto">
+    <div class="rv">
+      <span class="label">About</span>
+      <p class="quote" style="margin-top:16px">We started Sera because a shelf of twelve bottles did nothing for <em>one</em> reactive face.</p>
+      <p style="color:var(--ink-soft);font-size:14px;max-width:40ch;margin-top:22px">Four products, one routine, no fragrance and no promises about miracles. Every batch is mixed in Cairo, filled by hand and dated on the base.</p>
+    </div>
+    <div class="manifesto-media rv d1">
+      <img src="img/texture.webp" alt="Cream texture macro" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="news" id="letter">
+  <div class="wrap news-in">
+    <div class="rv">
+      <h2>A letter, once a month.</h2>
+      <p style="margin-top:14px">What we are testing, what failed, and when the next batch lands. No discount codes.</p>
+    </div>
+    <form class="field rv d1" onsubmit="return false">
+      <input type="email" placeholder="you@email.com" aria-label="Email">
+      <button type="submit" data-demo>Join</button>
+    </form>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo">Sera</div>
+        <p>Small batch skincare, made in Cairo. Four products, no fragrance, no fillers.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Shop</h4>
+        <a href="product.html?p=serum">The Serum</a>
+        <a href="product.html?p=milk">Cleansing Milk</a>
+        <a href="product.html?p=balm">Barrier Balm</a>
+        <a href="product.html?p=veil">Daily Veil</a>
+      </div>
+      <div class="foot-col">
+        <h4>About</h4>
+        <a href="#about">Our story</a>
+        <a href="#ritual">The ritual</a>
+        <a href="#letter">Journal</a>
+      </div>
+      <div class="foot-col">
+        <h4>Help</h4>
+        <a href="#shop">Shipping</a>
+        <a href="#shop">Returns</a>
+        <a href="#letter">Contact</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Sera Skin Lab</span>
+      <span>Demo storefront — no real checkout</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="main.js"></script>
+</body>
+</html>
